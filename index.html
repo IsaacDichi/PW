@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isaac Dichi</title>
+<meta name="claude:search" content="A personal academic homepage for a third-year economics PhD student working in decision theory, microeconomic theory and behavioral economics. Visitors read about a working paper, teaching experience and contact details, and can download a CV. It looks like a journal page under a bold ultramarine header with a portrait. Also called a faculty-style personal site or graduate student website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#e8e8f0);--mute:light-dark(#5b5f6e,#a0a3b5);--acc:light-dark(#1d2bd8,#a3acff);--rule:light-dark(#e2e4eb,#262838);--band:light-dark(#1d2bd8,#141b86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.08;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;padding-top:18px}
+.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;margin-bottom:clamp(28px,5vw,64px)}
+nav .home{font-family:Spectral,Georgia,serif;font-size:21px;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:0 22px;list-style:none;margin:0;padding:0}
+nav ul a{display:inline-block;padding:11px 0;text-decoration:none;opacity:.85}
+nav ul a:hover{opacity:1;text-decoration:underline}
+.intro{display:grid;gap:clamp(28px,5vw,72px);align-items:center}
+@media(min-width:760px){.intro{grid-template-columns:minmax(0,1fr) auto}}
+.hero h1{font-size:clamp(40px,5.4vw,56px)}
+.role{font-size:20px;margin:16px 0 4px}
+.fields{margin:0 0 22px;opacity:.82}
+.bio{max-width:34em;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1.5px solid rgba(255,255,255,.65);border-radius:999px;text-decoration:none;font-weight:500}
+.links a:hover{background:#fff;color:var(--band)}
+.ph{position:relative;width:clamp(200px,30vw,340px);aspect-ratio:4/5;margin:0;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.14);box-shadow:0 24px 48px -24px rgba(0,0,0,.45)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph span{position:absolute;inset:0;display:none;place-items:center;font:500 clamp(56px,8vw,96px)/1 Spectral,Georgia,serif;opacity:.8}
+.ph.none img{display:none}.ph.none span{display:grid}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="#top" id="top">Isaac Dichi</a>
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="cv.pdf">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="intro">
+      <div>
+        <h1>Isaac Dichi</h1>
+        <p class="role">Third-year PhD student in Economics, Duke University</p>
+        <p class="fields">Decision theory, microeconomic theory, behavioral economics</p>
+        <p class="bio">My research develops and axiomatizes models of choice in which people plan before they choose, with a focus on reference dependence and context effects.</p>
+        <div class="links">
+          <a href="cv.pdf">CV (PDF)</a>
+          <a href="mailto:id68@duke.edu">Email</a>
+        </div>
+      </div>
+      <figure class="ph">
+        <img id="ph" src="photo.jpg" alt="Portrait of Isaac Dichi">
+        <span aria-hidden="true">ID</span>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+<style>
+.sec{display:grid;gap:14px 56px}
+@media(min-width:900px){.sec{grid-template-columns:210px minmax(0,1fr)}}
+.sec h2{font-size:clamp(32px,3.6vw,42px)}
+.paper h3{font-size:clamp(24px,2.6vw,30px)}
+.meta{color:var(--mute);font-size:15px;margin:8px 0 12px}
+.paper p:last-child{max-width:66ch;margin:0}
+#teaching{border-top:1px solid var(--rule)}
+.job{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.job:first-child{padding-top:4px}
+.job:last-child{border-bottom:0}
+.job h3{font-size:22px}
+.job p{margin:4px 0 0;color:var(--mute)}
+.job .when{color:var(--mute);font-size:15px;white-space:nowrap;padding-top:4px}
+</style>
+
+<section id="research" class="band">
+  <div class="wrap sec">
+    <h2>Research</h2>
+    <article class="paper">
+      <h3>Plans and Decoys: A Model of Dynamic Reference Dependence</h3>
+      <p class="meta">Working paper · available upon request</p>
+      <p>I develop a two-stage model of choice in which the decision maker first plans and then chooses. The two decisions are made under possibly different menus. Both menus and the realized choice are observable, while the plan is not.</p>
+    </article>
+  </div>
+</section>
+
+<section id="teaching" class="band">
+  <div class="wrap sec">
+    <h2>Teaching</h2>
+    <div>
+      <div class="job">
+        <div>
+          <h3>Math Camp for Economics PhD Students</h3>
+          <p>Teaching assistant, Duke University</p>
+        </div>
+        <span class="when">August 2026</span>
+      </div>
+      <div class="job">
+        <div>
+          <h3>PhD Core Microeconomics</h3>
+          <p>Teaching assistant for the first-year PhD microeconomics sequence, Duke University</p>
+        </div>
+        <span class="when">Fall 2025 – Spring 2026</span>
+      </div>
+      <div class="job">
+        <div>
+          <h3>Advanced Microeconomics I</h3>
+          <p>Teaching assistant for Levent Ülkü, ITAM</p>
+        </div>
+        <span class="when">Spring 2023</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--band);color:#fff}
+footer a{color:#fff}
+footer h2{font-size:clamp(32px,3.6vw,42px);margin-bottom:24px}
+.contact{display:grid;gap:22px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));max-width:720px}
+.contact p{margin:0}
+.contact .k{font-size:14px;opacity:.75;margin-bottom:4px}
+.contact .v{font-size:19px}
+.small{margin-top:40px;font-size:14px;opacity:.7}
+</style>
+<footer id="contact" class="band">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <div>
+        <p class="k">Email</p>
+        <p class="v"><a href="mailto:id68@duke.edu">id68@duke.edu</a></p>
+      </div>
+      <div>
+        <p class="k">Curriculum vitae</p>
+        <p class="v"><a href="cv.pdf">Download CV (PDF)</a></p>
+      </div>
+    </div>
+    <p class="small">Last updated December 2026</p>
+  </div>
+</footer>
+
+<script>
+{
+  const im = document.getElementById('ph');
+  const backups = ['https://scholars.duke.edu/profile-images/thumbnail500/1353897.jpg'];
+  const fail = () => {
+    const next = backups.shift();
+    if (next) im.src = next;
+    else im.closest('.ph').classList.add('none');
+  };
+  im.addEventListener('error', fail);
+  if (im.complete && !im.naturalWidth) fail();
+}
+</script>
+</body>
+</html>
